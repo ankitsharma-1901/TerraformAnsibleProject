@@ -1,0 +1,14 @@
+---
+# tasks file for ansiblepackages
+- name: Wait for SSH to be available
+  ansible.builtin.wait_for:
+    delay: 10
+    timeout: 300
+    port: 22
+    state: started
+
+- name: Install required packages
+  yum:
+    name: "{{ item }}"
+    state: present
+  loop: "{{ packages }}"

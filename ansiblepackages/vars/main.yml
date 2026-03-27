@@ -1,0 +1,9 @@
+---
+# vars file for ansiblepackages
+packages:
+  - python3
+  - ansible
+  - nginx
+  - git
+  - htop
+ 
