@@ -5,5 +5,5 @@ packages:
   - ansible
   - nginx
   - git
-  - htop
+  - http
  
